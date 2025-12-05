@@ -1,0 +1,129 @@
+.area_nova_tarefa {
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-flow: row wrap;
+    /* padding: 10px; */
+    padding: 10px 110px 10px 110px;
+}
+
+#sobre_info {
+    width: 100%;
+    height: 82vh;
+    background: #fafafb;
+    padding: 6px;
+    border-radius: 0px 0px 10px 10px;
+}
+
+.gerenciar_tarefas {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-around;
+    flex-flow: row wrap;
+}
+
+.sobre_ {
+    width: 49%;
+    height: 100%;
+    border: 2px solid #dbdee5;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.espacar {
+    margin-bottom: 5px;
+}
+
+.espacar_el {
+    margin-top: 20px;
+}
+
+.sobre {
+    width: 100%;
+    height: 96%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-flow: column wrap;
+    padding: 0px;
+}
+
+.area_info {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-flow: column;
+    text-align: justify;
+    overflow-y: scroll;
+}
+
+.titulo_sobre_info {
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-flow: row;
+}
+
+.sobre p {
+    margin-left: 4px;
+}
+
+.tarefai {
+    gap: 4px;
+}
+
+.frase_final {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    border-left: 4px solid grey;
+    background: linear-gradient(135deg, #d7fcf4, #daece7);
+    padding: 6px;
+    text-align: center;
+}
+
+.area_desenvolvedor {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+
+.area_imagem {
+    width: 100%;
+    height: 90%;
+    display: flex;
+    flex-flow: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.area_imagem img {
+    width: 60%;
+    height: 50vh;
+    border-radius: 10px;
+}
+
+.area_btn_ {
+    width: 100%;
+    text-align: center;
+}
+
+.area_btn_ button {
+    width: 30%;
+}
+
+.area_btn_ button:hover {
+    width: 30%;
+}

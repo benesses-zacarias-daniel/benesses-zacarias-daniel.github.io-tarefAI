@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=7">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Um app para criar e adicionar tarefas,">
+    <meta name="keywords" content="Tarefa, App Tarefa, Aplicativo de Tarefa">
+    <meta name="author" content="Bensses Zacarias Daniel">
+    <link rel="stylesheet" href="./estilo_geral.css">
+    <link rel="stylesheet" href="./media_querys.css">
+    <link rel="stylesheet" href="./redifinir_informacoes.css">
+    <link rel="icon" href="./teste_l.jpg">
+    <!-- <link rel="stylesheet" href="../Utils/preferencias_do_usuario.css"> -->
+    <link rel="stylesheet" id="tema_" href="">
+    <title>Redefinir Minhas Informações</title>
+</head>
+
+<body>
+    <div class="area_tela_tarefai">
+        <!-- <div class="area_topo" id="area_topo">
+            <div class="titulo_topo">
+                <p class="titulo_app " id="titulo_app">
+                    TarefAI
+                </p>
+            </div>
+            <div class="area_btn_s_d">
+                <button class="btn_voltar_" id="btn_voltar_">
+                    <p>
+                        Voltar
+                    </p>
+                </button>
+            </div>
+        </div> -->
+        <div class="fundo_b fundo_borda">
+            <!-- <div id="titulo_redefinir_info" class="titulo_tarefai">
+                <p>
+                    Redefinir Informações
+                </p>
+            </div> esp_top-->
+            <div id="redefinir_info" class="redefinir_info fundo_borda">
+                <div class="gerenciar_tarefas_red">
+                    <div class="_foto_perfil ">
+                        <div class="are_foto">
+                            <div class="div_img fundo_borda">
+                                <label for="imagem_perfil" class="label_selec">
+                                    <img src="./conta_p.svg" id="imagem_do_usuario" class="img_user"
+                                        title="Clique no Botão  Selecionar Foto de Perfil TarefAI. Para escolher uma Foto de Perfil com até 16 Mb! (Máx 16 Mb) ">
+                                </label>
+                            </div>
+                        </div>
+                        <div class="_area_selec_foto">
+                            <button class="btn_escolher_img_perfil btn_fundo_black">
+                                <label id="label_selec" class="label_selec" for="imagem_perfil">
+                                    Selecionar Foto de Perfil TarefAI
+                                </label>
+                            </button>
+                            <input style="display: none;" type="file" accept="image/png , image/jpeg , image/jpg"
+                                class="imagem_perfil" id="imagem_perfil">
+                        </div>
+                    </div>
+                    <div id="usuario_redif" class="usuario_redif">
+                        <!-- <div>
+                            <p>
+                                Usuário
+                            </p>
+                        </div>
+                        <div class="area_input_redif">
+                            <input type="text" name="redifinir_user" id="redifinir_user" class="redifinir_user"
+                                value="tarefil" title="Esse é o seu Nome de Usuário do TarefAI" />
+                        </div> -->
+                        <div class="titulo_info">
+                            <p class="user_red _espacar_redif control_d">
+                                Redefinir Usuário
+                            </p>
+                            <img id="ocultar_1" src="detalhes_p.svg" style="display: none;"
+                                title="Use este botão para controlar a exibição das secções a redefinir"
+                                class="cursor_pointer control_exib_user control_ control_med" alt="">
+                        </div>
+
+                        <div class="area_input_redif">
+                            <div class="divs_el_redif esp_top_ fundo_f_b fundo_borda">
+                                <p class="user_t titulo_info">
+                                    Usuário
+                                </p>
+
+                                <input type="text" name="redifinir_user" id="redifinir_user" class="redifinir_user"
+                                    value="tarefil" title="Esse é o seu Nome de Usuário do TarefAI" />
+                            </div>
+                            <div class="divs_el_redif esp_top fundo_f_b fundo_borda">
+                                <p class="email">
+                                    E-mail
+                                </p>
+
+                                <input type="email" name="redifinir_email" id="redifinir_email" class="redifinir_user"
+                                    value="tarefil@gmail.com" title="Esse é o seu Email de Usuário do TarefAI" />
+                            </div>
+                        </div>
+                    </div>
+                    <div id="senha_redif" class="senha_redif control_d control_media">
+                        <div class="titulo_info">
+                            <p class="s_red _espacar_redif">
+                                Redefinir Senha
+                            </p>
+                            <img id="ocultar_2" src="ocultar_p.svg" style="display: none;"
+                                title="Use este botão para controlar a exibição das secções a redefinir"
+                                class="cursor_pointer control_exib_senha control_ control_med" alt="">
+                        </div>
+                        <div class="area_input_redif">
+                            <div class="control_area_redif">
+                                <div class="divs_el_redif esp_top_ fundo_f_b fundo_borda">
+                                    <p class="titulo_s">Nova Senha</p>
+                                    <input type="password" name="nova_senh" id="nova_senh"
+                                        class="nova_senh inputs_textos" />
+                                    <p class="senha_mostrar_nova verd_p red_p control_media redif_senha"></p>
+                                </div>
+                                <div class="divs_el_redif esp_top fundo_f_b fundo_borda">
+                                    <p class="titulo_c">Confirmar Senha</p>
+                                    <input type="password" name="confir_senh" id="confir_senh" class="confir_senh" />
+                                    <p class="senha_mostrar_conf redif_senha inputs_textos">
+                                        <!-- <span class="senha_mostrar_"></span> -->
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="area_btn_info">
+                        <button id="btn_salvar" class="btn_salvar_info btn_fundo_black">Salvar
+                            Alterações</button>
+                        <button id="btn_cancelar" class="btn_cancelar btn_ver btn_fundo_vermelho">Cancelar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="./topo_pages.js"></script>
+    <script src="./redefinir_informacoes.js" type="module"></script>
+</body>
+
+</html>

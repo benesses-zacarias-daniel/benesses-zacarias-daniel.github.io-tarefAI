@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=7">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Um app para criar e adicionar tarefas,">
+    <meta name="keywords" content="Tarefa, App Tarefa, Aplicativo de Tarefa">
+    <meta name="author" content="Bensses Zacarias Daniel">
+    <link rel="stylesheet" href="./estilo_geral.css">
+    <link rel="stylesheet" href="./media_querys.css">
+    <link rel="stylesheet" href="./informacoes_usuario.css">
+    <link rel="icon" href="./teste_l.jpg">
+    <link rel="stylesheet" id="tema_" href="">
+    <!-- <link rel="stylesheet" href="../Utils/preferencias_do_usuario.css"> -->
+    <title>Minhas Informações</title>
+</head>
+
+<body>
+    <div class="area_tela_tarefai">
+        <div class="fundo_b fundo_borda">
+            <div id="titulo_informacoes" class="titulo_tarefai">
+                <p class="titulo_">
+                    Minhas Informações
+                </p>
+            </div>
+            <div id="informacoes_do_usuario" class="informacoes_do_usuario">
+                <div class="_foto_perfil">
+                    <div class="are_foto">
+                        <div class="div_img fundo_borda">
+                            <img src="./conta_p.svg" id="imagem_do_usuario" class="img_user"
+                                title="Para mudar a foto de perfil TarefAI. Basta acessar á área Redefinir Informações">
+                        </div>
+                    </div>
+                </div>
+                <div class="_area_info_adicionais">
+                    <div class="area_info_conta">
+                        <div class="_nome_usuario campo_info_user">
+                            <span class="nome">
+                                Nome
+                            </span>
+                            <input type="text" id="input_nome_usuario" class="input_leitura"
+                                placeholder="Bensses@TarefAI" readonly>
+                        </div>
+                        <div class="_email_usuario campo_info_user">
+                            <span class="email">
+                                E-Mail
+                            </span>
+                            <input type="email" id="input_email_usuario" class="input_leitura"
+                                placeholder="bzd@gmail.com " readonly>
+                        </div>
+                        <div class="_senha_usuario campo_info_user">
+                            <span class="senha">
+                                Senha
+                            </span>
+                            <input type="password" name="palavra_passe" class="input_leitura" value="********" readonly>
+                        </div>
+                    </div>
+                    <div class="area_info_tarefas_">
+                        <div class="_tarefas espacar_el">
+                            <div id="t_con" class="div_con fundo_borda">
+                                <span class="titulo_con_">
+                                    Total Concluídas
+                                </span>
+                                <p class="tarefas_concluidas espacar_p">0 <!--<span id="total_con">Tarefas</span>--></p>
+                            </div>
+                            <div id="t_pen" class="div_con fundo_borda">
+                                <span class="titulo_pen">
+                                    Total de Pendentes
+                                </span>
+                                <p class="tarefas_pendentes espacar_p">0 <!--<span id="total_pen">Tarefas</span>--></p>
+                            </div>
+                            <div id="t_tar" class="div_con fundo_borda">
+                                <span class="total_tar">
+                                    Total de Tarefas
+                                </span>
+                                <p class="total_tarefas espacar_p">0 <!--<span id="total">Tarefas</span>--></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="./informacoes_usuario.js" type="module"></script>
+    <script src="./topo_pages.js"></script>
+</body>
+
+</html>

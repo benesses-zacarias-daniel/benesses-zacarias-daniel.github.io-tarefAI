@@ -1,0 +1,106 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    border: none;
+}
+
+body {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    border: none;
+    overflow-y: hidden;
+}
+
+#autenticacao_banco {
+    width: 100%;
+    height: 78.4vh;
+    background: #fafafb;
+    padding: 0px;
+    padding: 0px 0px 0px 10px;
+    overflow-y: hidden;
+    border-radius: 0px 0px 10px 10px;
+}
+
+.gerenciar_area_auten {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-flow: column wrap;
+    gap: 0px;
+}
+
+.banco {
+    width: 100%;
+    padding: 0px;
+    border-radius: 5px;
+}
+
+.autenticacao {
+    width: 100%;
+    padding: 0px;
+    border-radius: 5px;
+}
+
+.div_auten {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-flow: row wrap;
+    padding: 0px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.titulo_au_ban {
+    margin: 0px;
+    padding: 0px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+}
+
+.espacar_div_input {
+    margin-toP: 12PX;
+    margin-bottom: 12PX;
+}
+
+div input {
+    margin: 0px;
+    width: 82%;
+    padding: 10px;
+    cursor: not-allowed;
+}
+
+#senha_au {
+    margin: 0px;
+    margin-left: 12px;
+}
+
+.ajuste_span {
+    margin: 0px;
+    margin-right: 10px;
+}
+
+.ajuste_span_ {
+    margin: 0px;
+    margin-right: 25px;
+}
+
+.ajuste_span_host {
+    margin: 0px;
+    margin-right: 30px;
+}
+
+.ajuste_span_id {
+    margin: 0px;
+    margin-right: 48px;
+}
+
+.ajuste_span_email {
+    margin: 0px;
+    margin-right: 23px;
+}

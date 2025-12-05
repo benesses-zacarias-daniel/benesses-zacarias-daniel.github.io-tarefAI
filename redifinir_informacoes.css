@@ -1,0 +1,186 @@
+#redefinir_info {
+    width: 100%;
+    height: 89vh;
+    background: #fafafb;
+    padding: 0px;
+    overflow: hidden;
+    border-radius: 0px 0px 10px 10px;
+    padding: 0px 10px 0px 10px;
+}
+
+.area_input_redif input {
+    margin: 0px;
+    margin-top: 10px;
+    margin-left: 41px;
+    width: 100%;
+}
+
+.gerenciar_tarefas_red {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-flow: column wrap;
+    gap: 0px;
+}
+
+.usuario_redif {
+    width: 100%;
+    height: 23%;
+    padding: 0px;
+    border-radius: 5px;
+}
+
+.senha_redif {
+    width: 100%;
+    height: 25%;
+    padding: 0px;
+    border-radius: 5px;
+}
+
+.area_btn_info {
+    height: 10%;
+    width: 100%;
+    padding: 0px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-flow: row wrap;
+}
+
+.btn_salvar_info,
+.btn_cancelar {
+    width: 15%;
+}
+
+.btn_cancelar {
+    margin-left: 10px;
+}
+
+._espacar_redif {
+    margin: 0px;
+    margin-bottom: 8px;
+}
+
+.area_input_redif {
+    width: 100%;
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    flex-flow: row wrap;
+}
+
+.divs_el_redif {
+    width: 49%;
+    padding: 6px;
+}
+
+.titulo_info {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-flow: row wrap;
+}
+
+.divs_el_redif input {
+    margin: 0px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    margin-left: 40px;
+    width: 82%;
+}
+
+.redif_senha {
+    margin: 0px 0px 0px 41px;
+    opacity: 0.7;
+}
+
+/*Input foto*/
+._foto_perfil {
+    width: 100%;
+    height: 35%;
+    margin: 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-flow: column wrap;
+    gap: 0px;
+}
+
+.are_foto {
+    width: 100%;
+    height: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-flow: row wrap;
+    padding: 0px;
+
+}
+
+.label_selec img {
+    width: 100% !important;
+    height: 100% !important;
+}
+
+.label_selec {
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+}
+
+.div_img {
+    width: 140px;
+    height: 140px;
+    border: 2px solid #dcdfe5;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-flow: row wrap;
+}
+
+._area_selec_foto {
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-flow: column;
+    padding: 0px;
+    margin: 0px;
+}
+
+.btn_escolher_img_perfil label {
+    cursor: pointer;
+}
+
+.btn_escolher_img_perfil {
+    width: 20.0%;
+    height: 35px;
+}
+
+.btn_escolher_img_perfil:hover {
+    width: 20%;
+}
+
+.control_area_redif {
+    width: 100%;
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    flex-flow: row wrap;
+}
+
+.senha_mostrar_nova {
+    display: none
+}
+
+.senha_mostrar_conf {
+    width: 82%;
+    border-radius: 5px;
+    color: black;
+}

@@ -1,0 +1,103 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    border: none;
+}
+
+body {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    border: none;
+    overflow-y: hidden;
+}
+
+#area_config_tema {
+    width: 100%;
+    height: 78vh;
+    background: #fafafb;
+    padding: 0px;
+    padding: 0px !important;
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+}
+
+.gerenciar_idioma_tema {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-flow: column wrap;
+    height: 60vh;
+    margin-bottom: 6px;
+}
+
+.area_escolha {
+    border: 2px solid #dbdee5;
+    padding: 7px;
+    margin-left: 42px;
+}
+
+select {
+    border: 2px solid #dbdee5;
+    padding: 7px;
+    width: 94.4%;
+    margin-left: 42px;
+}
+
+select:focus {
+    border-color: #dbdee5;
+    outline: none;
+}
+
+.tema_idioma {
+    margin-top: 10px;
+    width: 95%;
+    padding: 0px;
+    border-radius: 5px;
+}
+
+.tema_ {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-flow: row wrap;
+}
+
+.titulo_tema_idioma {
+    margin: 0px;
+    padding: 0px;
+    margin-bottom: 7px;
+}
+
+.tema_ p {
+    margin-left: 4px;
+}
+
+.area_btn_s_d {
+    width: 9%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-flow: row wrap;
+    padding: 0px;
+    border-radius: 10px;
+}
+
+.area_btns {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-flow: row wrap;
+    position: absolute;
+    bottom: 40px;
+}
+
+.area_btns button {
+    width: 15%;
+}
+
+.btn_cancelar {
+    margin-left: 10px;
+}

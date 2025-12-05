@@ -1,0 +1,851 @@
+body {
+    overflow-x: none !important;
+}
+
+/* 1) MOBILE — até 480px */
+@media (max-width: 480px) {
+
+    .titulo_topo {
+        width: 70% !important;
+    }
+
+    .area_btn_s_d {
+        width: 20% !important;
+    }
+
+    .caixa_mens {
+        height: 200px !important;
+    }
+
+    .area_rodape_mens {
+        height: 25% !important;
+    }
+
+    .btn_voltar {
+        width: 20% !important;
+    }
+
+    .f_t {
+        margin: 0px !important;
+        margin-left: 5px !important;
+    }
+
+    .gerenciar_tarefas {
+        gap: 0px !important;
+    }
+
+    ._foto_perfil {
+        height: 40% !important;
+    }
+
+    .are_foto {
+        height: 80% !important;
+    }
+
+    .div_img {
+        height: 98% !important;
+    }
+
+    .btn_escolher_img_perfil {
+        width: 50% !important;
+    }
+
+    .usuario_redif,
+    .senha_redif {
+        height: 40% !important;
+    }
+
+    .area_btn_info {
+        padding-top: 10px !important;
+        margin: 0px !important;
+        height: 10% !important;
+    }
+
+    .area_input_redif {
+        justify-content: flex-start !important;
+        flex-flow: column wrap !important;
+    }
+
+    .divs_el_redif {
+        width: 100% !important;
+    }
+
+    .esp_top,
+    .esp_top_ {
+        margin-top: 8px !important;
+    }
+
+    .btn_salvar_info,
+    .btn_cancelar {
+        width: 30% !important;
+    }
+
+    .btn_salvar_info:hover {
+        width: 30% !important;
+    }
+
+    .titulo_topo {
+        width: 60% !important;
+    }
+
+    .control_media {
+        display: none !important;
+    }
+
+    .area_nova_tarefa {
+        padding: 0px !important;
+        justify-content: space-around !important;
+    }
+
+    #input_tarefa {
+        width: 72% !important;
+    }
+
+    .btn_add_tarefa {
+        width: 20% !important;
+    }
+
+    #btn_mostra_historico {
+        width: 47% !important;
+    }
+
+    .control_med {
+        display: block !important;
+    }
+
+    .tarefa_,
+    .sobre_ {
+        width: 100% !important;
+    }
+
+    .area_btn_confis {
+        margin-top: 135px !important;
+    }
+
+    .div_sobre {
+        top: 490px !important;
+    }
+
+    .titulo_tarefai {
+        font-size: 15px !important;
+    }
+
+    .armazem_mensagens {
+        width: 100% !important;
+    }
+
+    .btn_salvar {
+        width: 26% !important;
+    }
+
+    #select_ling {
+        width: 90% !important;
+    }
+
+    .btn_detalhes_dev {
+        width: 40% !important;
+    }
+
+    .mensagen_mot {
+        margin: 0px;
+    }
+
+    .alt {
+        height: 50px !important;
+    }
+
+    .gerenciar_apoio {
+        width: 80% !important;
+        height: 290px !important;
+    }
+
+    #_btn_apoio {
+        width: 30% !important;
+        height: 32px !important;
+    }
+}
+
+/* 2) MOBILE MÉDIO — 481px–768px */
+@media (min-width: 481px) and (max-width: 771px) {
+
+    .titulo_topo {
+        width: 70% !important;
+    }
+
+    .area_btn_s_d {
+        width: 20% !important;
+    }
+
+    .btn_sair {
+        width: 30% !important;
+        height: 31px !important;
+    }
+
+    .caixa_mens {
+        height: 200px !important;
+    }
+
+    .area_rodape_mens {
+        height: 25% !important;
+    }
+
+    .btn_voltar {
+        width: 20% !important;
+    }
+
+    .f_t {
+        margin: 0px !important;
+        margin-left: 5px !important;
+    }
+
+    .gerenciar_tarefas {
+        gap: 0px !important;
+    }
+
+    ._foto_perfil {
+        height: 40% !important;
+    }
+
+    .are_foto {
+        height: 80% !important;
+    }
+
+    .div_img {
+        height: 98% !important;
+    }
+
+    .btn_escolher_img_perfil {
+        width: 35% !important;
+    }
+
+    .usuario_redif,
+    .senha_redif {
+        height: 40% !important;
+    }
+
+    .area_btn_info {
+        margin: 0px !important;
+        height: 10% !important;
+    }
+
+    .area_input_redif {
+        justify-content: flex-start !important;
+        flex-flow: column wrap !important;
+    }
+
+    .divs_el_redif {
+        width: 100% !important;
+    }
+
+    .esp_top {
+        margin-top: 8px !important;
+    }
+
+    .btn_salvar_info,
+    .btn_cancelar {
+        width: 30% !important;
+    }
+
+    .btn_salvar_info:hover {
+        width: 30% !important;
+    }
+
+    .titulo_topo {
+        width: 60% !important;
+    }
+
+    .control_media {
+        display: none !important;
+    }
+
+    .area_nova_tarefa {
+        padding: 0px !important;
+        justify-content: space-around !important;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    #input_tarefa {
+        width: 72% !important;
+    }
+
+    .btn_add_tarefa {
+        width: 20% !important;
+    }
+
+    #btn_mostra_historico {
+        width: 47% !important;
+    }
+
+    .control_med {
+        display: block !important;
+    }
+
+    .tarefa_,
+    .sobre_ {
+        width: 100% !important;
+    }
+
+    .area_btn_confis {
+        margin-top: 135px !important;
+    }
+
+    .div_sobre {
+        top: 490px !important;
+    }
+
+    .titulo_tarefai {
+        font-size: 15px !important;
+    }
+
+    .armazem_mensagens {
+        width: 100% !important;
+    }
+
+    .btn_salvar {
+        width: 26% !important;
+    }
+
+    #select_ling {
+        width: 93.8% !important;
+    }
+
+    .btn_detalhes_dev {
+        width: 40% !important;
+    }
+
+    .mensagen_mot {
+        margin: 0px;
+    }
+
+    .alt {
+        height: 50px !important;
+    }
+
+    .gerenciar_apoio {
+        width: 70% !important;
+        height: 270px !important;
+    }
+
+    #_btn_apoio {
+        width: 30% !important;
+        height: 32px !important;
+    }
+}
+
+
+/*3) TABLET — 769px–1024px */
+@media (min-width: 771px) and (max-width: 850px) {
+
+    .titulo_topo {
+        width: 70% !important;
+    }
+
+    .area_btn_s_d {
+        width: 20% !important;
+    }
+
+    .btn_sair {
+        width: 30% !important;
+        height: 31px !important;
+    }
+
+    .caixa_mens {
+        height: 200px !important;
+    }
+
+    .area_rodape_mens {
+        height: 25% !important;
+    }
+
+    .btn_voltar {
+        width: 20% !important;
+    }
+
+    .f_t {
+        margin: 0px !important;
+        margin-left: 5px !important;
+    }
+
+    .gerenciar_tarefas {
+        gap: 0px !important;
+    }
+
+    ._foto_perfil {
+        height: 40% !important;
+    }
+
+    .are_foto {
+        height: 80% !important;
+    }
+
+    .div_img {
+        height: 98% !important;
+    }
+
+    .campo_info_user {
+        width: 110% !important;
+    }
+
+    .btn_escolher_img_perfil {
+        width: 30% !important;
+    }
+
+    .usuario_redif,
+    .senha_redif {
+        height: 40% !important;
+    }
+
+    .area_btn_info {
+        margin: 0px !important;
+        height: 10% !important;
+    }
+
+    .area_input_redif {
+        width: 100% !important;
+        display: flex !important;
+        align-items: start !important;
+        justify-content: space-between !important;
+        flex-flow: row wrap !important;
+    }
+
+    .divs_el_redif {
+        width: 100% !important;
+    }
+
+    .esp_top {
+        margin-top: 8px !important;
+    }
+
+    .btn_salvar_info,
+    .btn_cancelar {
+        width: 20% !important;
+    }
+
+    .titulo_topo {
+        width: 60% !important;
+    }
+
+    .control_media {
+        display: none !important;
+    }
+
+    .area_nova_tarefa {
+        padding: 0px !important;
+        justify-content: space-around !important;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    #input_tarefa {
+        width: 78% !important;
+    }
+
+    .btn_add_tarefa {
+        width: 17% !important;
+    }
+
+    #btn_mostra_historico {
+        width: 32% !important;
+    }
+
+    .control_med,
+    .constrol_med_es {
+        display: block !important;
+    }
+
+    .tarefa_,
+    .sobre_ {
+        width: 100% !important;
+    }
+
+    .area_btn_confis {
+        margin-top: 135px !important;
+    }
+
+    .div_sobre {
+        top: 490px !important;
+    }
+
+    .titulo_tarefai {
+        font-size: 15px !important;
+    }
+
+    .armazem_mensagens {
+        width: 100% !important;
+    }
+
+    .btn_salvar {
+        width: 19% !important;
+    }
+
+    #select_ling {
+        width: 94% !important;
+    }
+
+    .btn_detalhes_dev {
+        width: 25% !important;
+    }
+
+    .img_dev {
+        width: auto !important;
+    }
+
+    .mensagen_mot {
+        margin: 0px;
+    }
+}
+
+
+/*4) LAPTOP — 1025px–1366px*/
+@media (min-width: 851px) and (max-width: 1366px) {
+    .titulo_topo {
+        width: 86% !important;
+    }
+
+    .area_btn_s_d {
+        width: 14% !important;
+    }
+
+    .btn_sair {
+        width: 30% !important;
+        height: 31px !important;
+    }
+
+    .caixa_mens {
+        height: 200px !important;
+    }
+
+    .area_rodape_mens {
+        height: 25% !important;
+    }
+
+    .btn_voltar_ {
+        width: 42% !important;
+    }
+
+    .f_t {
+        margin: 0px !important;
+        margin-left: 5px !important;
+    }
+
+    .gerenciar_tarefas {
+        gap: 0px !important;
+    }
+
+    ._foto_perfil {
+        height: 40% !important;
+    }
+
+    .are_foto {
+        height: 80% !important;
+    }
+
+    .div_img {
+        height: 98% !important;
+    }
+
+    .campo_info_user {
+        width: 110% !important;
+    }
+
+    .btn_escolher_img_perfil {
+        width: 20% !important;
+    }
+
+    .usuario_redif {
+        height: 22% !important;
+    }
+
+    .senha_redif {
+        height: 25% !important;
+    }
+
+    .area_btn_info {
+        margin: 0px !important;
+        height: 7% !important;
+    }
+
+    .area_input_redif {
+        width: 100% !important;
+        display: flex !important;
+        align-items: start !important;
+        justify-content: space-between !important;
+        flex-flow: row wrap !important;
+    }
+
+    .divs_el_redif {
+        width: 49% !important;
+    }
+
+    .btn_salvar_info,
+    .btn_cancelar {
+        width: 15% !important;
+    }
+
+    .titulo_topo {
+        width: 60% !important;
+    }
+
+    .area_nova_tarefa {
+        padding: 0px !important;
+        justify-content: space-around !important;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    #input_tarefa {
+        width: 77% !important;
+    }
+
+    .btn_add_tarefa {
+        width: 17% !important;
+    }
+
+    #btn_mostra_historico {
+        width: 18% !important;
+    }
+
+    .esp_top,
+    .esp_top_ {
+        margin-top: 0px !important;
+    }
+
+    .tarefa_,
+    .sobre_ {
+        width: 49% !important;
+    }
+
+    .area_btn_confis {
+        margin-top: 135px !important;
+    }
+
+    .div_sobre {
+        top: 490px !important;
+    }
+
+    .titulo_tarefai {
+        font-size: 16px !important;
+    }
+
+    .armazem_mensagens {
+        width: 100% !important;
+    }
+
+    .gerenciar_tarefas_red {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        flex-flow: column wrap;
+        gap: 0px;
+    }
+
+    .control_ {
+        display: none !important;
+    }
+
+    .control_d {
+        display: block !important;
+    }
+
+    .btn_salvar,
+    #btn_cancelar {
+        width: 15% !important;
+    }
+
+    #select_ling {
+        width: 96.2% !important;
+    }
+
+    .frase_final {
+        width: 100%;
+    }
+
+    .btn_detalhes_dev {
+        width: 28% !important;
+    }
+
+    .img_dev {
+        width: auto !important;
+    }
+
+    .mensagen_mot {
+        margin: 0px;
+    }
+
+    /*Botões*/
+
+}
+
+/* /5) DESKTOP GRANDE — ≥ 1367px */
+@media (min-width: 1367px) {
+    .titulo_topo {
+        width: 70% !important;
+    }
+
+    .area_btn_s_d {
+        width: 20% !important;
+    }
+
+    .btn_sair {
+        width: 30% !important;
+        height: 31px !important;
+    }
+
+    .caixa_mens {
+        height: 200px !important;
+    }
+
+    .area_rodape_mens {
+        height: 25% !important;
+    }
+
+    .btn_voltar_ {
+        width: 32% !important;
+    }
+
+    .f_t {
+        margin: 0px !important;
+        margin-left: 5px !important;
+    }
+
+    .gerenciar_tarefas {
+        gap: 0px !important;
+    }
+
+    .gerenciar_tarefas_red {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        flex-flow: column wrap;
+        gap: 0px;
+    }
+
+    ._foto_perfil {
+        height: 40% !important;
+    }
+
+    .are_foto {
+        height: 80% !important;
+    }
+
+    .div_img {
+        height: 98% !important;
+    }
+
+    .campo_info_user {
+        width: 110% !important;
+    }
+
+    .btn_escolher_img_perfil {
+        width: 23% !important;
+    }
+
+    .usuario_redif,
+    .senha_redif {
+        height: 40% !important;
+    }
+
+    .area_btn_info {
+        margin: 0px !important;
+        height: 10% !important;
+    }
+
+    .area_input_redif {
+        justify-content: flex-start !important;
+        flex-flow: column wrap !important;
+    }
+
+    .divs_el_redif {
+        width: 100% !important;
+    }
+
+    .esp_top {
+        margin-top: 0px !important;
+    }
+
+    .btn_salvar_info,
+    .btn_cancelar {
+        width: 18% !important;
+    }
+
+    .titulo_topo {
+        width: 60% !important;
+    }
+
+    .control_media {
+        display: none !important;
+    }
+
+    .area_nova_tarefa {
+        padding: 0px !important;
+        justify-content: space-around !important;
+    }
+
+    #input_tarefa {
+        width: 80% !important;
+    }
+
+    .btn_add_tarefa {
+        width: 16% !important;
+    }
+
+    #btn_mostra_historico {
+        width: 23% !important;
+    }
+
+    .control_med,
+    .constrol_med_es {
+        display: block !important;
+    }
+
+    .tarefa_,
+    .sobre_ {
+        width: 49% !important;
+    }
+
+    .area_btn_confis {
+        margin-top: 135px !important;
+    }
+
+    .div_sobre {
+        top: 490px !important;
+    }
+
+    .titulo_tarefai {
+        font-size: 16px !important;
+    }
+
+    .armazem_mensagens {
+        width: 100% !important;
+    }
+
+    .btn_salvar,
+    #btn_cancelar {
+        width: 16% !important;
+    }
+
+    #select_ling {
+        width: 96.4% !important;
+    }
+
+    .frase_final {
+        width: 100%;
+    }
+
+    .btn_detalhes_dev {
+        width: 28% !important;
+    }
+
+    .img_dev {
+        width: auto !important;
+    }
+
+    .mensagen_mot {
+        margin: 0px;
+    }
+}

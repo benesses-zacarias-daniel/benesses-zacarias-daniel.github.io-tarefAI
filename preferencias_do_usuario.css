@@ -1,0 +1,194 @@
+* {
+    color: white !important;
+}
+
+:root {
+    --x_f: linear-gradient(135deg, #2a3642, #273442);
+    --f1: #151f28;
+    --f2: #19232c;
+    --b1: #384550;
+}
+
+.area_tela_tarefai {
+    /* background: linear-gradient(135deg, #adadadef, #becacaef); */
+    background: var(--x_f) !important;
+}
+
+.frase_final {
+    background: var(--x_f) !important;
+    border-color: var(--b1);
+}
+
+.area_topo {
+    /* background: #151f28; */
+    background: var(--f1) !important;
+    border-color: var(--b1) !important;
+}
+
+
+.titulo_btn_mens:hover {
+    color: rgb(100, 97, 97) !important;
+}
+
+.borda_con {
+    background: var(--x_f) !important;
+    border-color: var(--b1) !important;
+}
+
+.borda_pen {
+    border-color: var(--b1) !important;
+}
+
+/*area elementos*/
+
+.fundo_borda {
+    /* background: #19232c !important; */
+    background: var(--f2) !important;
+    border-color: var(--b1) !important;
+}
+
+.btn_desa_p {
+    background: var(--x_f) !important;
+    cursor: not-allowed;
+}
+
+.btn_desa_p:hover {
+    background: var(--x_f) !important;
+}
+
+.btn_desa_p:active {
+    transform: scale(1) !important;
+}
+
+.area_fundo_ {
+    background: var(--f2) !important;
+}
+
+input:focus {
+    border-color: var(--b1) !important;
+}
+
+input {
+    background: #1e2832 !important;
+    border-color: #2a3642 !important;
+    color: white !important;
+}
+
+input::placeholder {
+    color: white;
+    opacity: 0.9;
+}
+
+input[type="radio"] {
+    width: 14px;
+    height: 14px;
+    background: var(--f2) !important;
+    accent-color: var(--f2) !important;
+}
+
+input[type="radio"]:checked {
+    accent-color: #ffff !important;
+}
+
+.mensagem_p {
+    background: var(--x_f) !important;
+}
+
+.tela_dev_confi_user {
+    background: var(--x_f) !important;
+}
+
+.scrol {
+    scrollbar-color: var(--b1) var(--f2) !important;
+}
+
+.scrol::-webkit-scrollbar-track {
+    background: var(--f2) !important;
+    border-color: var(--f2) !important;
+}
+
+.scrol::-webkit-scrollbar-thumb {
+    background-color: var(--f2) !important;
+    border-color: var(--f2) !important;
+}
+
+.tema_idioma select {
+    background-color: var(--f1) !important;
+    border-color: var(--b1) !important;
+    color: #fff !important;
+}
+
+.tema_idioma select:focus {
+    border-color: #222c35 !important;
+    outline: none;
+}
+
+/*Elementos Gerais*/
+
+/*Estilo dos Botões que Tem o seu Fundo Normal Branco*/
+
+.btn_fundo_voltar {
+    background: #334353 !important;
+}
+
+.btn_fundo_voltar:hover {
+    background: #2e3e4d !important;
+}
+
+
+/*Botões com Fundo Verde*/
+.btn_fundo_black {
+    /* background-color: #3fb68b !important; */
+    /* background-color: #4caf8b !important; */
+    background-color: #3a9b8d !important;
+}
+
+.btn_fundo_black:hover {
+    background-color: #3a9b8cd7 !important;
+}
+
+/*Botões com Fundo Vermelho*/
+.btn_fundo_vermelho {
+    /* background: linear-gradient(135deg, #2a3642, #273442) !important; */
+    /* background: #b85c5c !important; */
+    /* background: #8b3a3a !important; */
+    background: #9b3a3a !important;
+}
+
+.btn_fundo_vermelho:hover {
+    /* background: linear-gradient(135deg, #273442, #3d4e5f) !important; */
+    /* background: #b85c5c !important; */
+    background-color: #9b3a3ad7 !important;
+
+}
+
+.btn_tela_config {
+    background: var(--f2) !important;
+}
+
+.btn_tela_config:hover {
+    background: #2d3c4b !important;
+}
+
+/*Botão Ocultar e Configuraões*/
+.btn_config_ocult {
+    background: #151f28 !important;
+}
+
+.btn_config_ocult:hover {
+    background: #24313d !important;
+}
+
+.red_p {
+    background: #9b3a3a !important;
+    padding-left: 5px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+}
+
+.verd_p {
+    background-color: #3a9b8d !important;
+    padding-left: 5px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+}

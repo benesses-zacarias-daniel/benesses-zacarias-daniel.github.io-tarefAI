@@ -1,0 +1,229 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    border: none;
+    box-sizing: border-box;
+}
+
+body {
+    padding: 0px;
+    margin: 0px;
+    border: none;
+    font-family: monospace;
+}
+
+.tela {
+    width: 100%;
+    height: 100vh;
+    background: #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #e3f2ef, #c0ddd4);
+}
+
+.area_campo_form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-flow: column;
+    gap: 15px;
+}
+
+.titulo_app p {
+    font-weight: bolder;
+}
+
+.centro {
+    text-align: center;
+}
+
+.area_log {
+    width: 25%;
+    height: 250px;
+    border: 1px solid #ddd;
+    background: #fff;
+    border-radius: 12px;
+    padding-top: 25px;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-bottom: 25px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.area_log:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.25);
+}
+
+.area_campos {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-flow: column;
+    gap: 15px;
+}
+
+.campos_entrada {
+    width: inherit;
+}
+
+input {
+    width: 100%;
+    height: 40px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+
+input:focus {
+    outline: none;
+    border: 1px solid #0ea779;
+    box-shadow: 0 0 5px #0ea7796e;
+}
+
+p {
+    text-align: center;
+}
+
+.area_rodape_login {
+    width: 100%;
+}
+
+button {
+    width: 30%;
+    height: 32px;
+    background: #248165;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    width: 30.5%;
+    height: 33px;
+    background: #0ea779;
+}
+
+button:active {
+    transform: scale(0.97);
+    background: #1b6b53;
+}
+
+/*Media Querys*/
+/* ================= RESPONSIVIDADE ================= */
+
+/* 1) Mobile pequeno até 480px */
+@media (max-width: 480px) {
+    .area_log {
+        width: 90%;
+        height: auto;
+        padding: 20px;
+    }
+
+    button {
+        width: 80%;
+        height: 40px;
+    }
+
+    button:hover {
+        width: 80%;
+        height: 40px;
+    }
+
+    input {
+        height: 45px;
+        padding: 8px;
+    }
+
+    .titulo_app p {
+        font-size: 1.2rem;
+    }
+}
+
+/* 2) Mobile médio 481px - 768px */
+@media (min-width: 481px) and (max-width: 768px) {
+    .area_log {
+        width: 70%;
+        height: auto;
+        padding: 25px;
+    }
+
+    button {
+        width: 60%;
+        height: 38px;
+    }
+
+    button:hover {
+        width: 60%;
+        height: 38px;
+    }
+
+    input {
+        height: 42px;
+        padding: 10px;
+    }
+
+    .titulo_app p {
+        font-size: 1.3rem;
+    }
+}
+
+/* 3) Tablet 769px - 1024px */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .area_log {
+        width: 50%;
+        height: auto;
+        padding: 30px;
+    }
+
+    button {
+        width: 40%;
+        height: 36px;
+    }
+
+    button:hover {
+        width: 40%;
+        height: 36px;
+    }
+
+    input {
+        height: 40px;
+        padding: 10px;
+    }
+
+    .titulo_app p {
+        font-size: 1.4rem;
+    }
+}
+
+/* 4) Laptops pequenos 1025px - 1366px */
+@media (min-width: 1025px) and (max-width: 1366px) {
+    .area_log {
+        width: 35%;
+        height: 250px;
+        padding: 25px;
+    }
+
+    button {
+        width: 30%;
+        height: 32px;
+    }
+
+    button:hover {
+        width: 30%;
+        height: 32px;
+    }
+
+    input {
+        height: 40px;
+        padding: 10px;
+    }
+
+    .titulo_app p {
+        font-size: 1.5rem;
+    }
+}

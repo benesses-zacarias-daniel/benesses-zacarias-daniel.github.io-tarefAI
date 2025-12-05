@@ -1,0 +1,158 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    border: none;
+}
+
+body {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    border: none;
+    overflow: hidden;
+    overflow-y: hidden;
+}
+
+.area_tela_tarefai {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(135deg, #e3f2ef, #c0ddd4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-flow: column;
+    padding: 12px;
+}
+
+.fundo_b {
+    width: 98%;
+    height: 100vh;
+    background: #fafbfc;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-flow: column wrap;
+    border-radius: 0px 0px 10px 10px;
+    padding: 0px;
+    border: 2px solid #949bd8;
+    border-top: 0px;
+}
+
+.fundo_f_b {
+    /*background: #fafafb;
+    background: #fefffe; */
+    border-radius: 5px;
+    border: 2px solid #dbdee5;
+}
+
+input {
+    height: 35px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 2px solid #dcdfe5;
+    outline: none;
+}
+
+input:focus {
+    border-color: #808080;
+}
+
+input[type="radio"] {
+    width: 13px !important;
+    height: 13px !important;
+    accent-color: blue !important;
+}
+
+button {
+    width: 5%;
+    height: 35px;
+    background: #248165;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    background: #0ea779;
+}
+
+button:active {
+    transform: scale(0.90);
+}
+
+.btn_ver {
+    background: #a70e0e;
+}
+
+.btn_ver:hover {
+    background: #812424;
+}
+
+.btn_desa {
+    background: #828383ef !important;
+    cursor: not-allowed;
+}
+
+.btn_desa:active {
+    transform: scale(1) !important;
+}
+
+.espacar {
+    margin-bottom: 10px;
+}
+
+.espacar_el {
+    margin-top: 10px;
+}
+
+.cursor_pointer {
+    cursor: pointer;
+}
+
+.titulo_tarefai {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 16px;
+    width: 100%;
+    font-weight: 400;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-flow: row wrap;
+    padding: 10px 0px 10px 5px;
+}
+
+/*Remover Essa Classe De Outros CSSs*/
+.tarefai {
+    width: 100%;
+    height: 4vh;
+    text-align: center;
+    font-style: italic;
+    opacity: 0.7;
+}
+
+.tarefai:hover {
+    opacity: 1;
+}
+
+.red {
+    background: #9b3a3a;
+    padding-left: 5px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+}
+
+.verd {
+    background: #0ea779;
+    padding-left: 5px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+}
+
+.logo_ {
+    width: 24px;
+    height: 24px;
+    border-radius: 14%;
+    margin-right: 4px;
+}

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=7">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Um app para criar e adicionar tarefas,">
+    <meta name="keywords" content="Tarefa, App Tarefa, Aplicativo de Tarefa">
+    <meta name="author" content="Bensses Zacarias Daniel">
+    <link rel="stylesheet" href="./estilo_geral.css">
+    <link rel="stylesheet" href="./media_querys.css">
+    <link rel="stylesheet" href="./filtrar_tarefa.css">
+    <link rel="icon" href="./teste_l.jpg">
+    <link rel="stylesheet" id="tema_" href="#">
+    <title>Filtrar Tarefas</title>
+</head>
+
+<body>
+    <div class="area_tela_tarefai">
+        <!-- <div class="area_topo" id="area_topo">
+            <div class="titulo_topo">
+                <p class="titulo_app " id="titulo_app">
+                    TarefAI
+                </p>
+            </div>
+            <div class="area_btn_s_d">
+                <button class="btn_voltar_" id="btn_voltar_">
+                    <p>
+                        Voltar
+                    </p>
+                </button>
+            </div>
+        </div> -->
+        <div class="fundo_b fundo_borda">
+            <div class="titulo_tarefai">
+                <p class="titulo_">
+                    Filtrar Tarefas
+                </p>
+            </div>
+            <div class="area_filtros_">
+                <div class="filtros">
+                    <div class="area_input_pesq">
+                        <input type="text" name="input_tarefa_pesq" id="input_tarefa_pesq" class="input_tarefa_pesq"
+                            placeholder="Filtrar Tarefa">
+                        <!-- <button id="btn_pesq" class="btn_pesq btn_add_desa"><img src="../ICONS/database_B.svg"
+                                alt=""></button> -->
+                    </div>
+                    <div class="area_filtradores">
+                        <div class="div_filtro">
+                            <input type="radio" name="selec_filtro" class="selec_filtro" id="todas_t" checked>
+                            <p class="f_t t_t">Todas Tarefas</p>
+                        </div>
+                        <div class="div_filtro">
+                            <input type="radio" name="selec_filtro" class="selec_filtro" id="con_t">
+                            <p class="f_t t_c">Tarefas Concluídas</p>
+                        </div>
+                        <div class="div_filtro">
+                            <input type="radio" name="selec_filtro" class="selec_filtro" id="pen_t">
+                            <p class="f_t t_p">Tarefas Pendentes</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="mostrar_tarefas_filtradas">
+                    <div class="container_tarefas scrol">
+                        <!-- <div class="tarefa_filtrada espacar_t fundo_borda">
+                            <img src="../ICONS/tarefa_f.svg" alt="">
+                            <p>Tarefa de Teste</p>
+                        </div>
+                        <div class="tarefa_filtrada espacar_t fundo_borda">
+                            <img src="../ICONS/tarefa_n.svg" alt="">
+                            <p>Tarefa de Teste</p>
+                        </div> -->
+                    </div>
+                </div>
+            </div>
+            <div class="tarefai">
+                <span class="texto_tarefai">TarefAI : Transformando Tarefas Em Metas Alcançadas</span>
+            </div>
+        </div>
+    </div>
+    <script src="./filtrar_tarefas.js" type="module"></script>
+    <script src="./topo_pages.js"></script>
+</body>
+
+</html>

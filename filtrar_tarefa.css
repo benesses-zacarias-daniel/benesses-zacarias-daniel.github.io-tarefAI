@@ -1,0 +1,129 @@
+/* .area_tela_tarefai {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(135deg, #e3f2ef, #c0ddd4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-flow: column;
+    padding: 12px;
+} 
+.area_filtro {
+    gap: 5px !important;
+} */
+
+.area_filtros_ {
+    width: 100%;
+    height: 77.8vh;
+    padding: 0px !important;
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+}
+
+.mostrar_tarefas_filtradas {
+    width: 100%;
+    height: 66vh;
+    margin-bottom: 2px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-flow: row wrap;
+    gap: 0px;
+    padding: 0px;
+}
+
+.container_tarefas {
+    width: inherit;
+    height: 98%;
+    overflow-y: auto;
+}
+
+.div_filtro {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-flow: row wrap;
+}
+
+.filtros {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-flow: column wrap;
+    width: 100%;
+    gap: 10px;
+}
+
+.area_filtradores {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-flow: row wrap;
+    width: 100%;
+    margin-bottom: 5px;
+}
+
+.f_t {
+    margin: 0px;
+    margin-left: 10px;
+    margin-right: 25px;
+}
+
+.espacar_t {
+    margin-bottom: 5px;
+}
+
+.tarefa_filtrada {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-flow: row wrap;
+    border: 2px solid #c6c6c9;
+    border-radius: 5px;
+    background: #f6f6fd;
+}
+
+.ocultar {
+    display: none;
+}
+
+.tarefai {
+    width: 100%;
+    height: 4vh;
+    margin-bottom: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-flow: row wrap;
+    opacity: 0.7;
+}
+
+.tarefai:hover {
+    opacity: 1;
+}
+
+.area_input_pesq {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-flow: row wrap;
+    width: 100%;
+}
+
+input {
+    width: 80%;
+}
+
+input:hover {
+    border-color: #cac5c4;
+}
+
+
+.btn_pesq {
+    width: 15%;
+}
+
+.btn_pesq:hover {
+    width: 15%;
+}

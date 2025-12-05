@@ -1,0 +1,62 @@
+.area_topo {
+    background: #f3f5f8;
+    width: 98%;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-flow: row wrap;
+    padding: 0px;
+    padding-right: 8px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 2px;
+    border-radius: 10px 10px 0px 0px;
+    /* border: 2px solid #949bd8; */
+    border: 2px solid #abbbec;
+}
+
+.titulo_app {
+    font-family: monospace;
+    font-weight: bolder;
+    font-size: 18px;
+}
+
+.titulo_topo {
+    width: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-flow: row wrap;
+    padding: 2px;
+    border-radius: 10px;
+}
+
+.area_btn_s_d {
+    width: 9%;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-flow: row wrap;
+    padding: 0px;
+    border-radius: 10px;
+}
+
+.btn_voltar_ {
+    width: 64%;
+    height: 31px;
+    background: #ced3dd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-flow: row;
+    color: #000;
+    font-size: 16px;
+}
+
+.btn_voltar_:hover {
+    width: 65.0%;
+    height: 31px;
+    background: #9e9c9c;
+}

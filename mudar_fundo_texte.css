@@ -1,0 +1,238 @@
+body {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    border: none;
+    overflow-y: hidden;
+    color: white !important;
+}
+
+.area_tela_tarefai {
+    width: 100%;
+    height: 100vh;
+    /* background: linear-gradient(135deg, #adadadef, #becacaef); */
+    background: linear-gradient(135deg, #2a3642, #273442) !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-flow: column;
+    padding: 12px;
+}
+
+.frase_final {
+    background: linear-gradient(135deg, #2a3642, #273442) !important;
+    border-color: #384550;
+}
+
+.btn_configuracoes {
+    background: #151f28 !important;
+}
+
+.btn_configuracoes:hover {
+    background: #151f28 !important;
+}
+
+.btn_sair,
+.btn_cancelar {
+    /* background: linear-gradient(135deg, #2a3642, #273442) !important; */
+    /* background: #b85c5c !important; */
+    /* background: #8b3a3a !important; */
+    background: #9b3a3a !important;
+}
+
+.btn_sair:hover,
+.btn_cancelar:hover {
+    /* background: linear-gradient(135deg, #273442, #3d4e5f) !important; */
+    /* background: #b85c5c !important; */
+    background-color: #9b3a3ad7 !important;
+}
+
+.tela_de_definicoes {
+    background: linear-gradient(135deg, #2a3642, #273442) !important;
+}
+
+.area_topo {
+    background: #151f28 !important;
+    color: white !important;
+    border-color: #384550 !important;
+}
+
+.btn_configs {
+    background: #1e2832 !important;
+    color: white !important;
+}
+
+.btn_configs:hover {
+    background: #24313d !important;
+}
+
+.btn_voltar,
+.btn_tela_dev {
+    background: #1e2832 !important;
+}
+
+.btn_voltar:hover,
+.btn_tela_dev:hover {
+    background: #24313d !important;
+}
+
+.area_filtro,
+.aera_redefinir_,
+.mensagem_,
+.div_mens,
+.area_sobre,
+.sobre_,
+.sobre {
+    background: #19232c !important;
+    border-color: #384550 !important;
+}
+
+.redefinir_info,
+.autenticacao_banco,
+.are_autemicacao,
+.todas_mensagens_div,
+.sobre_info,
+.tarefas_novas {
+    background: #19232c !important;
+}
+
+.area_tarefas {
+    width: 98%;
+    height: 100vh;
+    background: #19232c;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-flow: column wrap;
+    border-radius: 0px 0px 10px 10px;
+    padding: 8px;
+    border: 2px solid #384550;
+    border-top: 0px;
+}
+
+.area_informacoes,
+.divs_el_redif,
+.are_autemicacao,
+.area_mensagens,
+.area_idioma_tema,
+.area_config_tema {
+    background: #19232c !important;
+    border-color: #384550 !important;
+}
+
+#input_tarefa {
+    width: 82%;
+    height: 35px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 2px solid #2a3642;
+    background: #1e2832;
+    color: white;
+}
+
+#input_tarefa:focus {
+    outline: none;
+    height: 35px;
+    border-color: #384550 !important;
+}
+
+input {
+    background: #1e2832 !important;
+    border: 2px solid #2a3642 !important;
+    color: white !important;
+}
+
+input::placeholder {
+    color: white;
+    opacity: 0.9;
+}
+
+input[type="radio"] {
+    width: 14px;
+    height: 14px;
+    background: #19232c !important;
+    accent-color: #19232c !important;
+}
+
+input[type="radio"]:checked {
+    accent-color: #ffff !important;
+}
+
+.btn_add_tarefa,
+.btn_salvar_info,
+.btn_escolher_img_perfil,
+#btn_mostra_historico,
+.btn_salvar,
+#btn_detalhes_dev {
+    /* background-color: #3fb68b !important; */
+    /* background-color: #4caf8b !important; */
+    background-color: #3a9b8d !important;
+}
+
+.btn_add_tarefa:hover,
+.btn_salvar_info:hover,
+.btn_escolher_img_perfil:hover,
+#btn_mostra_historico:hover,
+.btn_salvar:hover,
+#btn_detalhes_dev:hover {
+    background-color: #3a9b8cd7 !important;
+}
+
+.div_con,
+.div_img,
+.area_escolha {
+    background: #151f28 !important;
+    border-color: #222c35 !important;
+}
+
+.area_tela_dev {
+    background: linear-gradient(135deg, #2a3642, #273442) !important;
+}
+
+.btn_voltar_ {
+    background: linear-gradient(135deg, #2a3642, #273442) !important;
+    color: white !important;
+}
+
+.tarefa_ {
+    width: 49%;
+    height: 100%;
+    background: #151f28;
+    border: 2px solid #222c35;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.area_tarefa_info,
+.todas_mensagens_div,
+.area_info {
+    scrollbar-color: #384550 #19232c !important;
+}
+
+.area_tarefa_info::-webkit-scrollbar-track,
+.todas_mensagens_div::-webkit-scrollbar-track {
+    background: #19232c !important;
+    border-radius: 10px !important;
+    border-color: #19232c !important;
+}
+
+.area_tarefa_info::-webkit-scrollbar-thumb {
+    background-color: #19232c !important;
+    border-radius: 10px !important;
+    border-color: #19232c !important;
+}
+
+.sobre_btn {
+    background: #3a9b8d !important;
+}
+
+.tema_idioma select {
+    background-color: #151f28 !important;
+    border-color: #222c35 !important;
+    color: #fff !important;
+}
+
+.tema_idioma select:focus {
+    border-color: #222c35 !important;
+    outline: none;
+}

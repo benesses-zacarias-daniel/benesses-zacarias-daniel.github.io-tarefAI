@@ -1,0 +1,134 @@
+.espacar_el {
+    margin-top: 20px;
+}
+
+.informacoes_do_usuario {
+    width: 100%;
+    height: 82vh;
+    margin: 0px;
+    padding: 0px !important;
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+}
+
+.titulo_informacoes {
+    width: 100%;
+}
+
+._foto_perfil {
+    height: 40%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-flow: column wrap;
+}
+
+._area_info_adicionais {
+    height: 58%;
+}
+
+.input_leitura {
+    cursor: not-allowed;
+}
+
+.are_foto {
+    width: 100%;
+    height: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-flow: row wrap;
+    padding: 0px;
+}
+
+
+.div_img {
+    width: 150px;
+    height: 150px;
+    border: 2px solid #dcdfe5;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-flow: row wrap;
+}
+
+._area_selec_foto {
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-flow: column;
+    padding: 4px;
+}
+
+.btn_escolher_img_perfil label {
+    cursor: pointer;
+}
+
+.btn_escolher_img_perfil {
+    width: 28.0%;
+}
+
+.btn_escolher_img_perfil:hover {
+    width: 28.3%;
+}
+
+.btn_escolher_img_perfil:active {
+    transform: scale(0.90);
+}
+
+.campo_info_user {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-flow: column;
+}
+
+.campo_info_user input {
+    margin: 0px;
+    margin-top: 2px;
+    margin-bottom: 2px;
+    margin-left: 40px;
+    width: 82%;
+}
+
+.area_info_tarefas_ {
+    width: 100%;
+}
+
+._tarefas {
+    width: inherit;
+    height: auto;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-flow: row;
+    padding: 3px;
+}
+
+.espacar_p {
+    /* border: 1px solid red; */
+    margin: 0px;
+    margin-top: 14px;
+    margin-left: 2px;
+}
+
+.div_con {
+    width: 32%;
+    height: 68px;
+    border: 2px solid #dcdfe5;
+    background: #fff;
+    padding: 4px;
+}
+
+.espacar_titulo {
+    padding: 5px 0px 0px 0px;
+}
+
+.img_user {
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+}

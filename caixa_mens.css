@@ -1,0 +1,155 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+/*Area de Estilizacao da Caixa de Mensagem*/
+.area_caixa_mens {
+    width: 100%;
+    height: 100vh;
+    background: #a7a2a24d;
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    left: 0px;
+    bottom: 0px;
+    z-index: 1000;
+}
+
+.caixa_mens {
+    width: 26%;
+    height: 260px;
+    border-radius: 10px;
+    padding: 0px;
+}
+
+.area_titulo_mens {
+    width: 100%;
+    height: 20%;
+    background: #ffffff;
+    display: flex;
+    flex-flow: row wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    border-radius: 10px 10px 0px 0px;
+}
+
+button {
+    cursor: pointer;
+}
+
+.area_titulo_mens button {
+    color: #a7a2a2;
+    background: none;
+    width: 25px;
+}
+
+.area_titulo_mens button:hover {
+    color: #000;
+}
+
+.area_titulo_mens p {
+    color: rgb(0, 0, 0);
+}
+
+.verme {
+    color: red;
+}
+
+.area_mens_mens {
+    width: 100%;
+    height: 64%;
+    background: white;
+    display: flex;
+    flex-flow: row wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.area_mens_mens p {
+    color: #000;
+    width: 100%;
+}
+
+.area_rodape_mens {
+    height: 15%;
+    background: rgb(255, 255, 255);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 0px;
+    border-radius: 0px 0px 10px 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.area_rodape_mens button {
+    width: 100px;
+    height: 28px;
+    background: #248165;
+    border-radius: 10px;
+    border: none;
+    color: #fff;
+}
+
+.area_rodape_mens .btn_n {
+    width: 100px;
+    height: 28px;
+    background: #812424;
+    border-radius: 10px;
+    border: none;
+    color: #fff;
+}
+
+.area_rodape_mens button:hover {
+    background: #1b5f4d;
+}
+
+/*
+.caixa_mens {
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+*/
+
+@media (max-width: 768px) {
+    .caixa_mens {
+        width: 80%;
+        height: auto;
+    }
+}
+
+.area_rodape_mens button:hover {
+    background: #1b5f4d;
+}
+
+.area_rodape_mens .btn_n:hover {
+    background: #5f1b1b;
+}
+
+/* 
+
+/* .area_rodape_mens button {
+    transition: background 0.3s ease;
+} */
+.caixa_mens {
+    animation: entrarCaixa 0.3s ease;
+}
+
+@keyframes entrarCaixa {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}

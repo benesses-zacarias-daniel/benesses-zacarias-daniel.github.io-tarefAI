@@ -1,0 +1,155 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    border: none;
+}
+
+body {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    border: none;
+    overflow-y: hidden;
+}
+
+/* .area_tela_tarefai {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(135deg, #e3f2ef, #c0ddd4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-flow: column;
+    padding: 12px;
+} */
+
+/* .area_tarefas {
+    width: 98%;
+    height: 100vh;
+    background: #fafbfc;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-flow: column wrap;
+    border-radius: 0px 0px 10px 10px;
+    padding: 8px;
+    border: 2px solid #949bd8;
+    border-top: 0px;
+} */
+.area_nova_tarefa {
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-flow: row wrap;
+    /* padding: 10px; */
+    padding: 0px 110px 0px 110px;
+}
+
+#input_tarefa {
+    width: 82%;
+    /* height: 35px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 2px solid #dcdfe5; */
+}
+
+.btn_add_tarefa {
+    width: 15%;
+}
+
+
+/* #input_tarefa:focus {
+    outline: none;
+    height: 35px;
+    border-color: #808080;
+} */
+
+#tarefas_novas {
+    width: 100%;
+    height: 76vh;
+    background: #fafafb;
+    padding: 10px;
+    border-radius: 0px 0px 10px 10px;
+}
+
+.gerenciar_tarefas {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-flow: row wrap;
+}
+
+.tarefa_ {
+    width: 49%;
+    height: 100%;
+    border: 2px solid #dbdee5;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.tarefas_in {
+    width: 100%;
+    height: 96%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-flow: row wrap;
+    padding: 0px;
+}
+
+.area_tarefa_info {
+    width: 100%;
+    height: 98%;
+    overflow-y: scroll;
+}
+
+.espacar {
+    margin-bottom: 5px;
+}
+
+.espacar_el {
+    margin-top: 20px;
+}
+
+.borda_pen {
+    border-radius: 5px;
+    border: 2px solid #dbdee5;
+}
+
+.borda_con {
+    border-radius: 5px;
+    border: 2px solid #dbdee5;
+    background: linear-gradient(135deg, #e3f2ef, #c0ddd4);
+}
+
+.nova_forma {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-flow: row wrap;
+}
+
+.div_1 {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-flow: row wrap;
+}
+
+.div_1 p {
+    margin-left: 4px;
+}
+
+.titulo_tarefas {
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-flow: row wrap;
+}

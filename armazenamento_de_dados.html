@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=7">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Um app para criar e adicionar tarefas,">
+    <meta name="keywords" content="Tarefa, App Tarefa, Aplicativo de Tarefa">
+    <meta name="author" content="Bensses Zacarias Daniel">
+    <link rel="stylesheet" href="estilo_geral.css">
+    <link rel="stylesheet" href="media_querys.css">
+    <link rel="stylesheet" href="amazenamento_de_dados.css">
+    <link rel="icon" href="teste_l.jpg">
+    <!-- <link rel="stylesheet" href="../Utils/preferencias_do_usuario.css"> -->
+    <link rel="stylesheet" id="tema_" href="">
+    <title>Amazenamento dos Dados</title>
+</head>
+
+<body>
+    <div class="area_tela_tarefai">
+        <div class="fundo_b fundo_borda">
+            <div id="titulo_autenticacao" class="titulo_tarefai">
+                <p class="titulo_">
+                    Armazenamento de Dados do Usuário e Autenticação
+                </p>
+            </div>
+            <div id="autenticacao_banco" class="autenticacao_banco fundo_borda">
+                <div class="gerenciar_area_auten">
+                    <div class="banco">
+                        <div class="titulo_au_ban">
+                            <p class="titulo_b">
+                                Banco de Dados
+                            </p>
+                        </div>
+                        <div class="div_auten espacar_div_input">
+                            <span class="ajuste_span_host">Host</span>
+                            <input type="text" name="host" id="host" value="localhost" readonly>
+                        </div>
+                        <div class="div_auten espacar_div_input">
+                            <span class="ajuste_span_ porta">Porta</span>
+                            <input type="text" name="porta" id="porta" value="18080" readonly>
+                        </div>
+                    </div>
+                    <div class="autenticacao">
+                        <div class="titulo_au_ban">
+                            <p class="titulo_a">
+                                Autenticação
+                            </p>
+                        </div>
+                        <div class="div_auten espacar_div_input">
+                            <span class="ajuste_span user_">Usuário</span>
+                            <input type="text" name="user_nome" id="user_nome" value="tarefil" readonly>
+                        </div>
+                        <div class="div_auten espacar_div_input">
+                            <span class="ajuste_span_email email">E-mail</span>
+                            <input type="email" name="email_user" id="email_user" value="" readonly>
+                        </div>
+                        <div class="div_auten espacar_div_input">
+                            <span class="ajuste_span senha">Senha</span>
+                            <input type="password" name="senha_au" id="senha_au" value="B3n3ss&s" readonly>
+                        </div>
+
+                        <div class="div_auten espacar_div_input">
+                            <span class="ajuste_span_id id">Id</span>
+                            <input type="text" name="input_id_usuario" id="input_id_usuario" value="" readonly>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <span class="tarefai">
+                <span class="texto_tarefai">
+                    TarefAI : Transformando Tarefas Em Metas Alcançadas
+                </span>
+            </span>
+        </div>
+    </div>
+    <script src="./armazenamento_de_dados.js" type="module"></script>
+    <script src="./topo_pages.js"></script>
+</body>
+
+</html>
